@@ -1,0 +1,38 @@
+[
+  {
+    "name": "1x1",
+    "triangles": 552,
+    "material_slots": 1,
+    "non_manifold_edges": 0
+  },
+  {
+    "name": "1x2",
+    "triangles": 804,
+    "material_slots": 1,
+    "non_manifold_edges": 0
+  },
+  {
+    "name": "2x2",
+    "triangles": 1308,
+    "material_slots": 1,
+    "non_manifold_edges": 0
+  },
+  {
+    "name": "1x4",
+    "triangles": 1308,
+    "material_slots": 1,
+    "non_manifold_edges": 0
+  },
+  {
+    "name": "L",
+    "triangles": 1280,
+    "material_slots": 1,
+    "non_manifold_edges": 0
+  },
+  {
+    "name": "T",
+    "triangles": 1612,
+    "material_slots": 1,
+    "non_manifold_edges": 0
+  }
+]

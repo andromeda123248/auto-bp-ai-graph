@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "unity": "6000.3.2f1",
+  "project": "C:\\Users\\razum\\OneDrive\\Документы\\ChatGPT\\Auto BP\\platform\\runs\\d21621f6bf4f4a29a9a40a6b1791f0b6\\slicepreview\\v24-d71fa750\\UnityProject",
+  "scene": "Assets/ColorExit/Scenes/Gameplay.unity",
+  "scene_roots": [
+    "Main Camera",
+    "Directional Light",
+    "Level 01"
+  ],
+  "custom_profiles_imported": 8,
+  "custom_profile_parse_errors": 0,
+  "official_archive_profiles": 82,
+  "python_tests_passed": 12,
+  "console_notes": [
+    "Unity SearchDatabase startup ArgumentOutOfRangeException observed; no profile parse errors.",
+    "MCP connection timed out after package resolution; official imports confirmed in unity-preview.log."
+  ],
+  "activation": "Open preview updated. New orchestration preparation hooks require server restart after active jobs finish.",
+  "limitations": "Custom safe areas are estimates; no device/iOS acceptance performed."
+}

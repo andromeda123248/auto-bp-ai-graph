@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv*/
+.codex/
+platform/runs/
+platform/*.sqlite3*
+platform/*.log
+platform/*.lock
+UnityLive/
+tmp/
+*.blend1

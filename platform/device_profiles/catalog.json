@@ -1,0 +1,14 @@
+{
+  "verified_on": "2026-12-04",
+  "safe_area_status": "Approximate layout test margins, not measured UIKit safeAreaInsets. No exact bezel/cutout simulation or hardware emulation.",
+  "devices": [
+    {"name":"iPhone 18 Pro","width":1206,"height":2622,"dpi":460,"source":"https://www.apple.com/iphone-18-pro/specs/"},
+    {"name":"iPhone 18 Pro Max","width":1320,"height":2868,"dpi":460,"source":"https://www.apple.com/iphone-18-pro/specs/"},
+    {"name":"iPhone Duo - inner","width":1878,"height":2670,"dpi":430,"source":"https://www.apple.com/iphone-duo/specs/"},
+    {"name":"iPhone Duo - outer","width":1398,"height":2034,"dpi":460,"source":"https://www.apple.com/iphone-duo/specs/"},
+    {"name":"iPhone 17","width":1206,"height":2622,"dpi":460,"source":"https://www.apple.com/iphone-17/specs/"},
+    {"name":"iPhone 17e","width":1170,"height":2532,"dpi":460,"source":"https://www.apple.com/iphone-17e/specs/"},
+    {"name":"iPhone Air","width":1260,"height":2736,"dpi":460,"source":"https://www.apple.com/iphone-air/specs/"},
+    {"name":"iPhone 16","width":1179,"height":2556,"dpi":460,"source":"https://www.apple.com/iphone-16/specs/"}
+  ]
+}
