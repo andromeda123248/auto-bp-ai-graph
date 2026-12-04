@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 .venv*/
-.codex/
+.codex/*
 platform/runs/
 platform/*.sqlite3*
 platform/*.log
@@ -9,3 +9,4 @@ platform/*.lock
 UnityLive/
 tmp/
 *.blend1
+!/.codex/config.toml

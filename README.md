@@ -21,3 +21,5 @@ python -m pip install Pillow imageio-ffmpeg yt-dlp
 - [Команды проекта и роли исполнителей](AGENTS.md).
 
 Проверки оркестратора: `python -m unittest discover -s platform`.
+
+Для Unity MCP установи mcp-for-unity и добавь его в PATH либо укажи путь в [.codex/config.toml](.codex/config.toml).

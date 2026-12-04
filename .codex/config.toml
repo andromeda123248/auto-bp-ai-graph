@@ -1,0 +1,6 @@
+[mcp_servers.unityMCP]
+command = "mcp-for-unity"
+args = ["--transport", "stdio"]
+startup_timeout_sec = 60
+env = { PYTHONUTF8 = "1", FASTMCP_CHECK_FOR_UPDATES = "off", DISABLE_TELEMETRY = "true" }
+
